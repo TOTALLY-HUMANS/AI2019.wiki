@@ -14,10 +14,15 @@ Open the wpa-supplicant configuration file in nano:
 
 Go to the bottom of the file and add the following:
 
-`network={`
-    `ssid="testing"`
-    `psk="testingPassword"`
-`} `
+```
+network={
+
+    ssid="testing"
+
+    psk="testingPassword"
+
+}
+``` 
 
 **HOX: Miten varmistamme, että voimme tarvittaessa muuttaa verkon tietoja? Laitehan täytyy kytkeä kisajärjestäjien verkkoon. SSH:n yli tämä lienee aika riskialtista ja voi helposti johtaa siihen, että laite ei enää yhdistä. Voiko tätä asetusta muuttaa käyttiksen BOOT-partitiolta. Sinänsä yhdistettäviä verkkoja voi lisätä monta wpa_supplicantiin.**
 
