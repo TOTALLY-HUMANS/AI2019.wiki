@@ -34,6 +34,6 @@ network={
 
 **HOX: oletustunnukset kannattanee vaihtaa ennen kilpailua**
 
-6. Valmis
+6. Asennetaan git, jotta voimme asentaa robottiin haluamaamme tavaraa `sudo apt install git.
 
 
